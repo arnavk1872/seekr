@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+qdrant-client==1.9.0
+sentence-transformers
+youtube-transcript-api
+python-dotenv
+pydantic==2.*
+openai
